@@ -1,7 +1,7 @@
 KDIR := /root/macos/3568/atomipisdk/kernel
 OUTDIR := $(PWD)/modules_out
 
-SUBDIRS := test
+SUBDIRS := test dsi smp
 
 .PHONY: all clean tmp
 
