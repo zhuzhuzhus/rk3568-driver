@@ -5,6 +5,8 @@ SUBDIRS := test dsi smp
 
 .PHONY: all clean tmp
 
+EXTRA_CFLAGS="-w"
+
 all:
 	@mkdir -p $(OUTDIR)
 	@for dir in $(SUBDIRS); do \
